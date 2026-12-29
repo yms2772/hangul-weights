@@ -2,9 +2,7 @@
 
 한글 144자 한 줄이 가중치의 전부인 알파벳 손글씨 인식기.
 
-![웹 화면](testdata/webui.png)
-
-[10초 데모 영상](testdata/demo.mp4)
+[![데모 영상](testdata/demo.gif)](testdata/demo.mp4)
 
 ```python
 from numpy import*
