@@ -34,3 +34,7 @@ from hangul_weights import predict
 
 predict(X)  # X: 28x28 배열, 배경 0, 획 255
 ```
+
+## 가중치 탐색
+
+`Claude Opus 5.6`으로 가중치를 찾았습니다.
